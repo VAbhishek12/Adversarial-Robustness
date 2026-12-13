@@ -1,3 +1,5 @@
+![Can AI Be Fooled?](assets/banner.svg)
+
 # Do Smoothing and Denoising Modules Improve Adversarial Training? A Controlled Study on CIFAR-10
 
 
